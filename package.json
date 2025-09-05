@@ -1,0 +1,19 @@
+{
+  "name": "full_backend_zero",
+  "version": "1.0.0",
+  "description": "Duy it fullstack backend zero",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "react"
+  ],
+  "author": "duy it",
+  "license": "ISC",
+  "dependencies": {
+    "express": "5.1.0"
+  }
+}
