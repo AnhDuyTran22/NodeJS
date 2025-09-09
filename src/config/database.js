@@ -1,5 +1,5 @@
 require('dotenv').config(); // Load biến môi trường từ file .env
-const mysql = require('mysql2');
+const mysql = require('mysql2/promise');
 // test connection
 // const connection = mysql.createConnection({
 //     host: process.env.DB_HOST || 'localhost',
